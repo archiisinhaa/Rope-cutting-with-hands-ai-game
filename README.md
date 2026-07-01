@@ -1,6 +1,6 @@
 # Rope Cutting
 
-**Made by Vansh Oberoi**
+**Made by Archi Sinha**
 
 A fully local browser game inspired by rope-cutting physics: cut ropes with your mouse/touchpad or with a live camera AR fingertip slash. It uses no paid APIs, no cloud backend, and no API keys.
 
