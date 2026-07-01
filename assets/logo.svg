@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="g" cx="30%" cy="20%" r="80%">
+      <stop offset="0" stop-color="#fff7d6"/>
+      <stop offset=".25" stop-color="#ffd166"/>
+      <stop offset=".58" stop-color="#ff4e91"/>
+      <stop offset="1" stop-color="#5c4dff"/>
+    </radialGradient>
+    <filter id="s"><feDropShadow dx="0" dy="36" stdDeviation="34" flood-color="#1b123e" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="1024" height="1024" rx="260" fill="url(#g)" filter="url(#s)"/>
+  <path d="M182 620c162-248 377-249 660-106" fill="none" stroke="#fff7d6" stroke-width="64" stroke-linecap="round" opacity=".92"/>
+  <path d="M260 544c110-112 256-119 454-47" fill="none" stroke="#7a3b18" stroke-width="24" stroke-linecap="round" opacity=".44"/>
+  <circle cx="318" cy="650" r="86" fill="#fff7d6" opacity=".95"/>
+  <circle cx="705" cy="404" r="92" fill="#fff7d6" opacity=".95"/>
+  <path d="M672 320l238-164" stroke="#fff" stroke-width="58" stroke-linecap="round"/>
+  <path d="M642 352l256 130" stroke="#fff" stroke-width="58" stroke-linecap="round"/>
+  <circle cx="636" cy="365" r="38" fill="#2a194b" opacity=".35"/>
+  <text x="512" y="872" font-family="Arial, sans-serif" font-size="96" text-anchor="middle" fill="#fff" font-weight="900">ROPE CUTTING</text>
+</svg>

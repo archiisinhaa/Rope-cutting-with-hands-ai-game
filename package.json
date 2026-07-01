@@ -1,0 +1,13 @@
+{
+  "name": "rope-cutting",
+  "version": "1.0.0",
+  "description": "Local camera AR and mousepad rope cutting physics game made by Vansh Oberoi.",
+  "private": true,
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "start:python3": "python3 -m http.server 8080"
+  },
+  "keywords": ["canvas", "camera-ar", "rope-physics", "local-game", "javascript"],
+  "author": "Vansh Oberoi",
+  "license": "MIT"
+}

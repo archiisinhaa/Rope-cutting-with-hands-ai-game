@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rope Cutting — Made by Vansh Oberoi</title>
+  <meta name="description" content="Local camera AR rope cutting game with 200 levels, endless mode, mouse/touch mode, and playful physics." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app loading">
+    <video id="cameraFeed" playsinline muted autoplay></video>
+    <canvas id="fxBackdrop" aria-hidden="true"></canvas>
+
+    <header class="topbar glass">
+      <div class="brandLockup">
+        <div class="logoOrb" aria-hidden="true">
+          <span class="ropeStroke"></span>
+          <span class="bladeSpark"></span>
+        </div>
+        <div>
+          <h1>Rope Cutting</h1>
+          <p>Made by Vansh Oberoi</p>
+        </div>
+      </div>
+
+      <div class="statusPills" aria-label="Game status">
+        <span class="pill" id="modePill">Mouse / Touch</span>
+        <span class="pill" id="levelPill">Level 1</span>
+        <span class="pill" id="starsPill">★ 0/3</span>
+      </div>
+    </header>
+
+    <main class="stageShell">
+      <section class="gameCard glass">
+        <canvas id="gameCanvas" width="1920" height="1080" aria-label="Rope Cutting game canvas"></canvas>
+        <div id="trackingHud" class="trackingHud hidden">
+          <div class="trackingDot"></div>
+          <span id="trackingText">Camera warming up…</span>
+        </div>
+        <div id="toast" class="toast hidden"></div>
+      </section>
+
+      <aside class="controlDock glass" aria-label="Game controls">
+        <div class="scoreRow">
+          <div>
+            <span class="tinyLabel">Score</span>
+            <strong id="scoreValue">0</strong>
+          </div>
+          <div>
+            <span class="tinyLabel">Best</span>
+            <strong id="bestValue">0</strong>
+          </div>
+        </div>
+
+        <div class="buttonGrid">
+          <button id="playBtn" class="primaryBtn">Play</button>
+          <button id="restartBtn">Restart</button>
+          <button id="nextBtn">Next</button>
+          <button id="levelsBtn">Levels</button>
+          <button id="cameraBtn">Camera AR</button>
+          <button id="mouseBtn">Mousepad</button>
+          <button id="calibrateBtn" class="softBtn">Finger Lock</button>
+          <button id="endlessBtn" class="softBtn">Endless</button>
+        </div>
+
+        <div class="miniPanel">
+          <h2>How to cut</h2>
+          <p>Mouse/touch: slash across a rope. Camera AR: start camera, hold your index finger inside the glowing reticle, tap Finger Lock, then slice in the air.</p>
+        </div>
+
+        <div class="settingsList">
+          <label><input id="soundToggle" type="checkbox" checked /> Sound effects</label>
+          <label><input id="particlesToggle" type="checkbox" checked /> Childly animations</label>
+          <label><input id="mirrorToggle" type="checkbox" checked /> Mirror camera</label>
+          <label><input id="hiResToggle" type="checkbox" checked /> 4K-style high detail</label>
+        </div>
+      </aside>
+    </main>
+
+    <div id="introOverlay" class="overlay show">
+      <div class="heroCard glass">
+        <div class="heroLogo" aria-hidden="true">✂️🍬</div>
+        <p class="eyebrow">Local • No paid APIs • Camera AR + Mousepad</p>
+        <h2>Rope Cutting</h2>
+        <p class="heroCopy">A polished rope physics game with 200 real generated levels, endless mode, fingertip slash detection, candy physics, stars, bumpers, portals, particles, and playful sound effects.</p>
+        <div class="heroActions">
+          <button id="startMouseBtn" class="primaryBtn big">Start Mousepad Mode</button>
+          <button id="startCameraBtn" class="big">Start Camera AR</button>
+        </div>
+        <p class="credit">Made by Vansh Oberoi</p>
+      </div>
+    </div>
+
+    <div id="levelsOverlay" class="overlay hidden">
+      <div class="levelsPanel glass">
+        <div class="panelHeader">
+          <div>
+            <p class="eyebrow">Level Database</p>
+            <h2>200 handcrafted-feel generated levels</h2>
+          </div>
+          <button id="closeLevelsBtn" aria-label="Close level selector">×</button>
+        </div>
+        <div class="worldTabs" id="worldTabs"></div>
+        <div class="levelsGrid" id="levelsGrid"></div>
+      </div>
+    </div>
+
+    <div id="winOverlay" class="overlay hidden">
+      <div class="winCard glass">
+        <div class="winMascot">😋</div>
+        <p class="eyebrow" id="winEyebrow">Level complete</p>
+        <h2 id="winTitle">Munchy got the candy!</h2>
+        <p id="winStats">Score +0 • Stars 0/3</p>
+        <div class="heroActions">
+          <button id="winNextBtn" class="primaryBtn big">Next Level</button>
+          <button id="winReplayBtn" class="big">Replay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/levels.js" defer></script>
+  <script src="src/game.js" defer></script>
+</body>
+</html>
